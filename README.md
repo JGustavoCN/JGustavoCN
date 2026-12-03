@@ -231,7 +231,7 @@
     <td width="50%" valign="top">
       <strong>Últimos Repositórios Atualizados</strong><br/><br/>
       <!-- recent_updates starts -->
-• <a href="https://github.com/JGustavoCN/template-tcc-ifs-latex"><b>template-tcc-ifs-latex</b></a> <sub>(JavaScript • 2026-11-27)</sub><br>• <a href="https://github.com/JGustavoCN/mcp-gdocs-latex"><b>mcp-gdocs-latex</b></a> <sub>(Go • 2026-11-27)</sub><br>• <a href="https://github.com/JGustavoCN/PlayIFS"><b>PlayIFS</b></a> <sub>(Dart • 2026-09-10)</sub><br>• <a href="https://github.com/JGustavoCN/pharmastation"><b>pharmastation</b></a> <sub>(Java • 2026-09-08)</sub>
+• <a href="https://github.com/JGustavoCN/mcp-ifs"><b>mcp-ifs</b></a> <sub>(TypeScript • 2026-12-02)</sub><br>• <a href="https://github.com/JGustavoCN/template-tcc-ifs-latex"><b>template-tcc-ifs-latex</b></a> <sub>(JavaScript • 2026-11-27)</sub><br>• <a href="https://github.com/JGustavoCN/mcp-gdocs-latex"><b>mcp-gdocs-latex</b></a> <sub>(Go • 2026-11-27)</sub><br>• <a href="https://github.com/JGustavoCN/PlayIFS"><b>PlayIFS</b></a> <sub>(Dart • 2026-09-10)</sub>
 <!-- recent_updates ends -->
     </td>
     <td width="50%" valign="top">
