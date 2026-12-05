@@ -16,8 +16,8 @@
   <path d="M 1 15 A 14 14 0 0 1 15 1 L 825 1 A 14 14 0 0 1 839 15 L 839 40 L 1 40 Z" class="hdr" />
   <line x1="1" y1="40" x2="839" y2="40" stroke="#21262d" stroke-width="1" />
 
-  <text x="26" y="25" class="hdr-txt">ATIVIDADE AUTOMATIZADA VIA GITHUB ACTIONS • 04/12/2026</text>
-  <text x="814" y="25" text-anchor="end" class="stats-txt">21 Repos • 19 Stars • 17 Seguidores</text>
+  <text x="26" y="25" class="hdr-txt">ATIVIDADE AUTOMATIZADA VIA GITHUB ACTIONS • 05/12/2026</text>
+  <text x="814" y="25" text-anchor="end" class="stats-txt">21 Repos • 20 Stars • 17 Seguidores</text>
 
   <text x="26" y="64" class="col-title">Últimos Repositórios Atualizados</text>
   <rect x="26" y="76" width="378" height="26" rx="6" class="row-bg" /><circle cx="40" cy="89" r="4.5" fill="#3178C6" /><text x="53" y="93" class="repo-name">mcp-ifs</text><text x="392" y="93" text-anchor="end" class="meta">TypeScript • 2026-12-02</text><rect x="26" y="108" width="378" height="26" rx="6" class="row-bg" /><circle cx="40" cy="121" r="4.5" fill="#F7DF1E" /><text x="53" y="125" class="repo-name">template-tcc-ifs-latex</text><text x="392" y="125" text-anchor="end" class="meta">JavaScript • 2026-11-27</text><rect x="26" y="140" width="378" height="26" rx="6" class="row-bg" /><circle cx="40" cy="153" r="4.5" fill="#00ADD8" /><text x="53" y="157" class="repo-name">mcp-gdocs-latex</text><text x="392" y="157" text-anchor="end" class="meta">Go • 2026-11-27</text><rect x="26" y="172" width="378" height="26" rx="6" class="row-bg" /><circle cx="40" cy="185" r="4.5" fill="#0175C2" /><text x="53" y="189" class="repo-name">PlayIFS</text><text x="392" y="189" text-anchor="end" class="meta">Dart • 2026-09-10</text>
