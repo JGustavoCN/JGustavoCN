@@ -231,13 +231,13 @@
     <td width="50%" valign="top">
       <strong>Últimos Repositórios Atualizados</strong><br/><br/>
       <!-- recent_updates starts -->
-• <a href="https://github.com/JGustavoCN/template-tcc-ifs-latex"><b>template-tcc-ifs-latex</b></a> <sub>(JavaScript • 2026-12-30)</sub><br>• <a href="https://github.com/JGustavoCN/mcp-ifs"><b>mcp-ifs</b></a> <sub>(TypeScript • 2026-12-16)</sub><br>• <a href="https://github.com/JGustavoCN/mcp-gdocs-latex"><b>mcp-gdocs-latex</b></a> <sub>(Go • 2026-11-27)</sub><br>• <a href="https://github.com/JGustavoCN/PlayIFS"><b>PlayIFS</b></a> <sub>(Dart • 2026-09-10)</sub>
+• <a href="https://github.com/JGustavoCN/tcc-bsi-ifs-rag-mcp"><b>tcc-bsi-ifs-rag-mcp</b></a> <sub>(HTML • 2027-01-01)</sub><br>• <a href="https://github.com/JGustavoCN/template-tcc-ifs-latex"><b>template-tcc-ifs-latex</b></a> <sub>(JavaScript • 2027-01-01)</sub><br>• <a href="https://github.com/JGustavoCN/mcp-ifs"><b>mcp-ifs</b></a> <sub>(TypeScript • 2026-12-16)</sub><br>• <a href="https://github.com/JGustavoCN/mcp-gdocs-latex"><b>mcp-gdocs-latex</b></a> <sub>(Go • 2026-11-27)</sub>
 <!-- recent_updates ends -->
     </td>
     <td width="50%" valign="top">
       <strong>Últimos Releases Publicados</strong><br/><br/>
       <!-- recent_releases starts -->
-• <a href="https://github.com/JGustavoCN/pharmastation/releases/tag/v1.1.0"><b>pharmastation</b> <code>v1.1.0</code></a> <sub>(2026-09-08)</sub><br>• <a href="https://github.com/JGustavoCN/latex-filhos-de-obaluaie/releases/tag/build-1"><b>latex-filhos-de-obaluaie</b> <code>build-1</code></a> <sub>(2026-07-14)</sub>
+• <a href="https://github.com/JGustavoCN/template-tcc-ifs-latex/releases/tag/v3.2.0"><b>template-tcc-ifs-latex</b> <code>v3.2.0</code></a> <sub>(2027-01-01)</sub><br>• <a href="https://github.com/JGustavoCN/pharmastation/releases/tag/v1.1.0"><b>pharmastation</b> <code>v1.1.0</code></a> <sub>(2026-09-08)</sub><br>• <a href="https://github.com/JGustavoCN/latex-filhos-de-obaluaie/releases/tag/build-1"><b>latex-filhos-de-obaluaie</b> <code>build-1</code></a> <sub>(2026-07-14)</sub>
 <!-- recent_releases ends -->
     </td>
   </tr>
